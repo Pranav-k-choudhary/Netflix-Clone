@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Netflix Inspired Website (HTML \& CSS)
 
 This is a static Netflix-inspired website created using only HTML and CSS.
@@ -25,3 +26,7 @@ This project is built for practice purposes to improve:
 * CSS styling and layout
 * Responsive web design
 * UI design skills
+=======
+# Netflix-Clone
+A static Netflix-inspired webpage built only with HTML and CSS. Features a responsive layout, movie sections, and hover effects, similar to Netflix’s interface.
+>>>>>>> 6a45e649e839dd9616138780a61480fd1cee25b3
